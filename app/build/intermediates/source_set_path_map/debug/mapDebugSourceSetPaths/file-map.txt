@@ -1,0 +1,7 @@
+com.toolsbostdil.app-pngs-0 /data/data/com.termux/files/home/TOOLS_BOST_DIL/app/build/generated/res/pngs/debug
+com.toolsbostdil.app-resValues-1 /data/data/com.termux/files/home/TOOLS_BOST_DIL/app/build/generated/res/resValues/debug
+com.toolsbostdil.app-packageDebugResources-2 /data/data/com.termux/files/home/TOOLS_BOST_DIL/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.toolsbostdil.app-packageDebugResources-3 /data/data/com.termux/files/home/TOOLS_BOST_DIL/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.toolsbostdil.app-debug-4 /data/data/com.termux/files/home/TOOLS_BOST_DIL/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.toolsbostdil.app-debug-5 /data/data/com.termux/files/home/TOOLS_BOST_DIL/app/src/debug/res
+com.toolsbostdil.app-main-6 /data/data/com.termux/files/home/TOOLS_BOST_DIL/app/src/main/res
